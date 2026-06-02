@@ -1,0 +1,9 @@
+src/
+├── components/
+│   ├── TacticalIcons.tsx   // Tes pictos Joueurs/Ballon
+│   └── Court.tsx           // (Optionnel) Si tu veux isoler le dessin du terrain
+├── constants.ts            // Couleurs Jaune/Noir JSA et dimensions
+├── types.ts                // Interfaces ElementPosition, Frame
+├── App.tsx                 // Le chef d'orchestre (Logique & Timeline)
+├── App.css                 // Ton style déporté
+└── main.tsx                // Point d'entrée Vite
